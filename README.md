@@ -20,6 +20,13 @@ Le fonctionnement du projet se déroule en plusieurs étapes :
 
    Une fois le graphe construit, le programme `chemin.py` permet de rechercher le plus court chemin entre deux pages Wikipédia.
 
+## ⚠️ État actuel du projet
+
+**Attention : le scraping des pages Wikipédia ne fonctionne actuellement plus correctement.**
+
+Wikipédia a renforcé ses protections contre les robots et les requêtes automatisées. Ces protections empêchent le programme `scrap.py` de récupérer correctement le contenu des pages et les liens qu'elles contiennent.
+
+
 ## Technologies utilisées
 
 - **Python** : langage de programmation utilisé pour le projet.
